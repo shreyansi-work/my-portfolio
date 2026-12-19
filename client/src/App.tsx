@@ -1,30 +1,48 @@
-import Header from './components/Header';
-import Hero from './components/Hero';
-import About from './components/About';
-import Skills from './components/Skills';
-import Experience from './components/Experience';
-import Projects from './components/Projects';
-import Education from './components/Education';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import { RouterProvider, useRouter } from './lib/router';
+import { ThemeProvider } from './lib/theme';
+import { getProject } from './data/projects';
+import Layout from './components/Layout';
+import Home from './pages/Home';
+import ProjectPage from './pages/ProjectPage';
+import NotFound from './pages/NotFound';
+
+function Routes() {
+  const { path } = useRouter();
+  const normalized = path.replace(/\/+$/, '') || '/';
+
+  if (normalized === '/') {
+    return (
+      <Layout>
+        <Home />
+      </Layout>
+    );
+  }
+
+  if (normalized.startsWith('/projects/')) {
+    const slug = normalized.slice('/projects/'.length);
+    const project = !slug.includes('/') ? getProject(slug) : undefined;
+    if (project) {
+      return (
+        <Layout>
+          <ProjectPage key={project.slug} project={project} />
+        </Layout>
+      );
+    }
+  }
+
+  return (
+    <Layout>
+      <NotFound />
+    </Layout>
+  );
+}
 
 export default function App() {
   return (
-    <>
-      <a href="#about" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-indigo-600 focus:px-4 focus:py-2 focus:text-white">
-        Skip to content
-      </a>
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Skills />
-        <Experience />
-        <Projects />
-        <Education />
-        <Contact />
-      </main>
-      <Footer />
-    </>
+    <ThemeProvider>
+      <RouterProvider>
+        <Routes />
+      </RouterProvider>
+    </ThemeProvider>
   );
 }

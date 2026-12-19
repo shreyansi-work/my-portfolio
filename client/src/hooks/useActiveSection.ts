@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 /** Returns the id of the section currently in the middle of the viewport (for nav highlighting). */
-export function useActiveSection(ids: string[]) {
+export function useActiveSection(ids: string[], rerunKey?: string) {
   const [active, setActive] = useState('');
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export function useActiveSection(ids: string[]) {
       if (el) observer.observe(el);
     });
     return () => observer.disconnect();
-  }, [ids]);
+  }, [ids, rerunKey]);
 
   return active;
 }
