@@ -1,39 +1,70 @@
+export type JobProject = { name: string; slug: string };
+
 export type Job = {
   company: string;
   role: string;
   period: string;
+  start: string;
+  end: string;
+  current?: boolean;
   location?: string;
+  summary: string;
   highlights: string[];
-  workedOn?: string[]; // project names (must match names in projects.ts)
+  stack: string[];
+  projects: JobProject[];
 };
 
-// Text follows your resume. The Bigscal entry deliberately has no backend claims.
 export const jobs: Job[] = [
   {
     company: 'WebOsmotic Private Limited',
     role: 'AI Full-Stack Developer',
     period: 'January 2024 – Present',
+    start: '2024',
+    end: 'Now',
+    current: true,
     location: 'Surat, Gujarat',
+    summary: 'Owning product features end to end across web, mobile and production AI systems.',
     highlights: [
-      'Delivered end-to-end product features across frontend and backend with React.js, React Native, TypeScript, Node.js, Express.js and NestJS, owning API contracts, business logic, database integration and client-side implementation, with reusable frontend components and backend services.',
-      'Built REST APIs and backend services with Node.js and NestJS over MongoDB and PostgreSQL, covering authentication, authorization, validation, pagination, filtering, business workflows and data access using Prisma.',
-      'Implemented production workflows for real-time communication, payments, subscriptions, orders, inventory and notifications using Socket.IO, Stripe, OTP/social authentication and external REST APIs, and integrated AWS S3, Google Drive, OneDrive, Confluence and other third-party services.',
-      'Improved application performance through code splitting, lazy loading, memoization and fewer unnecessary re-renders, and diagnosed and resolved production issues across frontend, backend, APIs, databases and integrations.',
-      'Applied AI-assisted development with Claude Code CLI and Antigravity, using agents, skills, rules and hooks for consistent results.',
+      'Delivered full-stack features using React.js, React Native, TypeScript, Node.js, Express.js and NestJS.',
+      'Developed and maintained 50+ REST APIs.',
+      'Developed production RAG chatbot capabilities using Python, FastAPI, OpenAI and Anthropic Claude.',
+      'Implemented document processing, embeddings, vector search and source citations.',
+      'Worked on custom Python agents and MCP integrations.',
+      'Implemented payment, subscription, order, inventory and notification workflows.',
+      'Improved frontend performance using code splitting, lazy loading and memoization.',
+      'Supported testing, debugging and CI/CD workflows.',
     ],
-    workedOn: ['Paid', 'Mabel', 'Narad', 'Real-Time Dashboard'],
+    stack: ['React.js', 'React Native', 'TypeScript', 'Node.js', 'Express.js', 'NestJS', 'Python', 'FastAPI', 'RAG', 'MCP'],
+    projects: [
+      { name: 'Narad', slug: 'narad' },
+      { name: 'Paid', slug: 'paid' },
+      { name: 'Mabel', slug: 'mabel' },
+      { name: 'Real-Time Dashboard', slug: 'real-time-dashboard' },
+    ],
   },
   {
     company: 'Bigscal Technologies Pvt. Ltd.',
     role: 'Full-Stack Developer',
     period: 'January 2022 – December 2023',
+    start: '2022',
+    end: '2023',
+    current: false,
     location: 'Surat, Gujarat',
+    summary: 'Building frontend and desktop experiences for enterprise and workforce products.',
     highlights: [
-      'Developed frontend features for the BigDesk Electron.js desktop application using React.js.',
-      'Developed reusable React components and management interfaces using Redux Toolkit and RTK Query.',
-      'Managed client-side state with Redux and integrated REST APIs into React.js screens.',
-      'Built responsive user interfaces with Material UI and Bootstrap.',
+      'Developed Electron.js desktop application features.',
+      'Built reusable React components and interfaces.',
+      'Used Redux Toolkit and RTK Query for state management and API data handling.',
+      'Integrated REST APIs.',
+      'Developed responsive interfaces.',
+      'Participated in debugging, optimization and application maintenance.',
     ],
-    workedOn: ['BigDesk'],
+    stack: ['Electron.js', 'React.js', 'TypeScript', 'Redux Toolkit', 'RTK Query', 'Material UI'],
+    projects: [
+      { name: 'BigDesk', slug: 'bigdesk' },
+      { name: 'Sotira', slug: 'sotira' },
+      { name: 'GIFT City', slug: 'gift-city' },
+      { name: 'StorageDNA', slug: 'storagedna' },
+    ],
   },
 ];
