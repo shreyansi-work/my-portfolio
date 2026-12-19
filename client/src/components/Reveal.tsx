@@ -1,32 +1,25 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import { useInView } from '../hooks/useInView';
 
-/** Fades content in once when it scrolls into view. */
-export default function Reveal({ children, className = '', delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+type RevealProps = {
+  children: ReactNode;
+  className?: string;
+  delay?: number;
+  variant?: 'up' | 'left' | 'right' | 'scale' | 'fade' | 'clip';
+  threshold?: number;
+};
 
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    if (!('IntersectionObserver' in window)) {
-      setVisible(true);
-      return;
-    }
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setVisible(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' },
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, []);
+/** Fades and lifts content in once when it scrolls into view. */
+export default function Reveal({ children, className = '', delay = 0, variant = 'up', threshold = 0.12 }: RevealProps) {
+  const { ref, inView } = useInView<HTMLDivElement>({ threshold });
 
   return (
-    <div ref={ref} style={{ transitionDelay: `${delay}ms` }} className={`reveal ${visible ? 'is-visible' : ''} ${className}`}>
+    <div
+      ref={ref}
+      data-variant={variant}
+      style={{ transitionDelay: `${delay}ms` }}
+      className={`reveal ${inView ? 'is-visible' : ''} ${className}`}
+    >
       {children}
     </div>
   );
