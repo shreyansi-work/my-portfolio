@@ -18,7 +18,7 @@ function GroupHeader({ code, title, count, description }: { code: string; title:
           <h3 className="mt-3 text-[1.7rem] font-semibold leading-tight tracking-tight sm:text-[2rem]">{title}</h3>
         </div>
         <div className="max-w-md md:text-right">
-          <p className="text-[0.76rem] leading-relaxed text-muted">{description}</p>
+          <p className="text-[0.76rem] leading-relaxed text-secondary">{description}</p>
           <p className="mt-2 font-mono text-[0.5rem] uppercase tracking-[0.14em] text-flare">{count} case studies</p>
         </div>
       </div>
@@ -90,7 +90,7 @@ export default function Work() {
 
       <Reveal delay={100}>
         <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-xl border border-line bg-panel px-5 py-4 sm:flex-row sm:items-center">
-          <p className="max-w-3xl text-[0.78rem] leading-relaxed text-muted">
+          <p className="max-w-3xl text-[0.78rem] leading-relaxed text-secondary">
             Professional projects were built inside product teams. No client names, private URLs, customer data or invented business metrics are
             shown anywhere on this site. Personal and AI projects link only to real public URLs.
           </p>
@@ -98,7 +98,7 @@ export default function Work() {
             href={profile.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-2 font-mono text-[0.58rem] uppercase tracking-[0.12em] text-fg transition-colors hover:text-flare"
+            className="inline-flex shrink-0 items-center gap-2 font-mono text-[0.58rem] uppercase tracking-[0.12em] text-fg transition-colors hover:text-accent-hover"
           >
             <GithubIcon width={14} height={14} />
             More code on GitHub

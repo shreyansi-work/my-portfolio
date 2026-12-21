@@ -34,7 +34,7 @@ export default function About() {
       <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-16">
         <div>
           <Reveal>
-            <div className="space-y-5 text-[0.95rem] leading-relaxed text-muted sm:text-base">
+            <div className="space-y-5 text-[0.95rem] leading-relaxed text-secondary sm:text-base">
               <p className="text-lg leading-relaxed text-fg sm:text-xl">
                 I&apos;m a full-stack developer with <span className="text-flare">five years of experience</span> building web, mobile and desktop
                 applications — including SaaS platforms, payment workflows and production AI systems.
@@ -58,17 +58,17 @@ export default function About() {
           <Reveal delay={80}>
             <div className="mt-9 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2">
               {capabilities.map((item, index) => (
-                <div key={item.title} className="group bg-bg p-4 transition-colors hover:bg-bg-2 sm:p-5">
+                <div key={item.title} className="group bg-panel p-4 transition-colors hover:bg-panel-2 sm:p-5">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[0.55rem] tracking-[0.16em] text-flare">{String(index + 1).padStart(2, '0')}</span>
                     <ArrowUpRightIcon
                       width={13}
                       height={13}
-                      className="text-muted/40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-flare"
+                      className="text-muted/50 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-hover"
                     />
                   </div>
                   <h3 className="mt-2 text-[0.92rem] font-semibold tracking-tight">{item.title}</h3>
-                  <p className="mt-1.5 text-[0.76rem] leading-relaxed text-muted">{item.body}</p>
+                  <p className="mt-1.5 text-[0.76rem] leading-relaxed text-secondary">{item.body}</p>
                 </div>
               ))}
             </div>
@@ -79,7 +79,7 @@ export default function About() {
               {principles.map(([title, body]) => (
                 <li key={title} className="border-l border-line-strong pl-4">
                   <p className="font-mono text-[0.56rem] uppercase tracking-[0.14em] text-flare">{title}</p>
-                  <p className="mt-1.5 text-[0.74rem] leading-relaxed text-muted">{body}</p>
+                  <p className="mt-1.5 text-[0.74rem] leading-relaxed text-secondary">{body}</p>
                 </li>
               ))}
             </ul>
@@ -119,7 +119,7 @@ export default function About() {
                 ['Company', 'WebOsmotic Private Limited'],
               ].map(([label, value]) => (
                 <div key={label} className="flex items-start justify-between gap-4 border-b border-line pb-3 last:border-0 last:pb-0">
-                  <dt className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">{label}</dt>
+                  <dt className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">{label}</dt>
                   <dd className="max-w-[60%] text-right text-[0.78rem] font-medium leading-snug text-fg">{value}</dd>
                 </div>
               ))}
@@ -137,7 +137,7 @@ export default function About() {
             </div>
 
             <div className="relative mt-6 flex items-center justify-between border-t border-line pt-5">
-              <span className="inline-flex items-center gap-1.5 font-mono text-[0.52rem] uppercase tracking-[0.12em] text-muted">
+              <span className="inline-flex items-center gap-1.5 font-mono text-[0.52rem] uppercase tracking-[0.12em] text-secondary">
                 <MapPinIcon width={11} height={11} /> Surat, IN
               </span>
               <a href={profile.resumeAiFullStack} download className="inline-flex items-center gap-1.5 text-[0.68rem] font-semibold text-flare hover:underline">
@@ -145,7 +145,7 @@ export default function About() {
               </a>
             </div>
 
-            <div className="relative mt-4 flex items-center gap-2 font-mono text-[0.5rem] uppercase tracking-[0.12em] text-muted">
+            <div className="relative mt-4 flex items-center gap-2 font-mono text-[0.5rem] uppercase tracking-[0.12em] text-secondary">
               <BriefcaseIcon width={11} height={11} /> Web · Mobile · Desktop · AI
             </div>
           </aside>

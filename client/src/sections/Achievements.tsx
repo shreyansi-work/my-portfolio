@@ -19,7 +19,7 @@ function Counter({ item, start }: { item: Achievement; start: boolean }) {
   const value = useCountUp(item.value, start, 1700);
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-panel p-4 transition-colors hover:border-flare/35 sm:p-5">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-panel p-4 shadow-[var(--shadow-card)] transition-colors hover:border-accent/40 sm:p-5">
       <div
         aria-hidden
         className="absolute -right-10 -top-10 h-28 w-28 rounded-full opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
@@ -37,7 +37,7 @@ function Counter({ item, start }: { item: Achievement; start: boolean }) {
           <span className="text-flare">{item.suffix}</span>
         </p>
         <p className="mt-2 text-[0.76rem] font-semibold leading-snug text-fg">{item.label}</p>
-        <p className="mt-1.5 text-[0.68rem] leading-relaxed text-muted">{item.detail}</p>
+        <p className="mt-1.5 text-[0.68rem] leading-relaxed text-secondary">{item.detail}</p>
       </div>
     </article>
   );
@@ -69,7 +69,7 @@ export default function Achievements() {
 
       <Reveal delay={120}>
         <div className="mt-6 flex flex-col items-start justify-between gap-3 border-t border-line pt-4 sm:flex-row sm:items-center">
-          <p className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-muted">
+          <p className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-secondary">
             5+ years · 10+ professional projects · 50+ APIs · 5+ delivered · 100+ problems · 12K+ clients reached
           </p>
           <p className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-flare">measured in shipped work</p>

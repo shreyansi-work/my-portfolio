@@ -15,7 +15,7 @@ export default function ProjectDiagram({ stages, accent }: { stages: DiagramStag
       <div className="absolute inset-0 blueprint opacity-50" aria-hidden />
 
       <div className="relative flex items-center justify-between gap-4">
-        <span className="font-mono text-[0.56rem] uppercase tracking-[0.16em] text-muted">Signal path</span>
+        <span className="font-mono text-[0.56rem] uppercase tracking-[0.16em] text-secondary">Signal path</span>
         <span className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-[var(--accent)]">{stages.length} stages</span>
       </div>
 
@@ -27,7 +27,7 @@ export default function ProjectDiagram({ stages, accent }: { stages: DiagramStag
                 index === 0 ? 'border-[color:var(--accent-line)]' : 'border-line-strong'
               }`}
             >
-              <span className={`-rotate-45 font-mono text-[0.5rem] ${index === 0 ? 'text-[var(--accent)]' : 'text-muted'}`}>
+              <span className={`-rotate-45 font-mono text-[0.5rem] ${index === 0 ? 'text-[var(--accent)]' : 'text-secondary'}`}>
                 {index + 1}
               </span>
             </span>
@@ -53,13 +53,13 @@ export default function ProjectDiagram({ stages, accent }: { stages: DiagramStag
             <h3 className="mt-2.5 text-base font-semibold tracking-tight">{stage.title}</h3>
             <ul className="mt-3 space-y-1.5">
               {stage.items.map((item) => (
-                <li key={item} className="flex items-start gap-2 text-[0.72rem] leading-snug text-muted">
+                <li key={item} className="flex items-start gap-2 text-[0.72rem] leading-snug text-secondary">
                   <span className="mt-[0.42rem] h-1 w-1 shrink-0 bg-[var(--accent)]/70" aria-hidden />
                   {item}
                 </li>
               ))}
             </ul>
-            {stage.note && <p className="mt-3 border-t border-line pt-2 text-[0.64rem] leading-relaxed text-muted/80">{stage.note}</p>}
+            {stage.note && <p className="mt-3 border-t border-line pt-2 text-[0.64rem] leading-relaxed text-secondary/80">{stage.note}</p>}
           </li>
         ))}
       </ol>

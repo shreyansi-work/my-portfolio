@@ -30,7 +30,7 @@ function SkillBar({ skill, delay }: { skill: Skill; delay: number }) {
     <div ref={ref}>
       <div className="flex items-baseline justify-between gap-3">
         <span className="text-[0.78rem] font-medium text-fg">{skill.name}</span>
-        <span className="font-mono text-[0.58rem] text-muted">{skill.level}%</span>
+        <span className="font-mono text-[0.58rem] text-secondary">{skill.level}%</span>
       </div>
       <div
         className="mt-2 h-[4px] overflow-hidden rounded-full bg-line"
@@ -70,7 +70,7 @@ function Gauge({ value }: { value: number }) {
       </svg>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
         <span className="font-display text-lg font-semibold leading-none">{value}%</span>
-        <span className="mt-1 font-mono text-[0.4rem] uppercase tracking-[0.16em] text-muted">avg</span>
+        <span className="mt-1 font-mono text-[0.4rem] uppercase tracking-[0.16em] text-secondary">avg</span>
       </div>
     </div>
   );
@@ -134,17 +134,17 @@ export default function Skills() {
                   className={`group relative flex shrink-0 items-center gap-3 rounded-lg border px-3.5 py-3 text-left transition-all lg:w-full lg:px-4 ${
                     selected
                       ? 'border-line-strong bg-panel-2 text-fg'
-                      : 'border-transparent bg-transparent text-muted hover:border-line hover:bg-panel hover:text-fg'
+                      : 'border-transparent bg-transparent text-secondary hover:border-line hover:bg-panel hover:text-fg'
                   }`}
                 >
                   {selected && <span className="absolute inset-y-3 left-0 hidden w-px bg-flare lg:block" aria-hidden />}
-                  <span className={`font-mono text-[0.52rem] ${selected ? 'text-flare' : 'text-muted/60'}`}>{String(index + 1).padStart(2, '0')}</span>
-                  <span className={`hidden h-8 w-8 shrink-0 place-items-center rounded-[0.35rem] border lg:grid ${selected ? 'border-flare/40 bg-flare/10 text-flare' : 'border-line bg-bg-2 text-muted'}`}>
+                  <span className={`font-mono text-[0.52rem] ${selected ? 'text-flare' : 'text-secondary/60'}`}>{String(index + 1).padStart(2, '0')}</span>
+                  <span className={`hidden h-8 w-8 shrink-0 place-items-center rounded-[0.35rem] border lg:grid ${selected ? 'border-flare/40 bg-flare/10 text-flare' : 'border-line bg-bg-2 text-secondary'}`}>
                     <GroupIcon groupKey={item.key} width={14} height={14} />
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block whitespace-nowrap text-[0.76rem] font-semibold lg:whitespace-normal">{item.title}</span>
-                    <span className="mt-0.5 hidden font-mono text-[0.48rem] uppercase tracking-[0.12em] text-muted lg:block">
+                    <span className="mt-0.5 hidden font-mono text-[0.48rem] uppercase tracking-[0.12em] text-secondary lg:block">
                       {item.skills.length} skills · {average(item)}%
                     </span>
                   </span>
@@ -152,7 +152,7 @@ export default function Skills() {
               );
             })}
           </div>
-          <p className="mt-4 hidden font-mono text-[0.52rem] leading-relaxed text-muted lg:block">
+          <p className="mt-4 hidden font-mono text-[0.52rem] leading-relaxed text-secondary lg:block">
             Levels are honest working estimates, reviewed as the stack evolves.
           </p>
         </Reveal>
@@ -178,7 +178,7 @@ export default function Skills() {
                   <span className="font-mono text-[0.52rem] uppercase tracking-[0.16em]">{group.short}</span>
                 </div>
                 <h3 className="mt-2 text-xl font-semibold tracking-tight sm:text-2xl">{group.title}</h3>
-                <p className="mt-2 max-w-md text-[0.8rem] leading-relaxed text-muted">{group.blurb}</p>
+                <p className="mt-2 max-w-md text-[0.8rem] leading-relaxed text-secondary">{group.blurb}</p>
               </div>
               <Gauge value={average(group)} />
             </div>
@@ -190,7 +190,7 @@ export default function Skills() {
             </div>
 
             <div className="relative mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4">
-              <span className="font-mono text-[0.52rem] uppercase tracking-[0.12em] text-muted">
+              <span className="font-mono text-[0.52rem] uppercase tracking-[0.12em] text-secondary">
                 {group.skills.length} tools in this area
               </span>
               <span className="font-mono text-[0.52rem] uppercase tracking-[0.12em] text-flare">self-assessed · production-tested</span>

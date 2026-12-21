@@ -3,7 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 export type Theme = 'dark' | 'light';
 
 const STORAGE_KEY = 'sa-theme';
-const META_COLOR: Record<Theme, string> = { dark: '#06080f', light: '#f1ece0' };
+const META_COLOR: Record<Theme, string> = { dark: '#080B16', light: '#F5F4FA' };
 
 type ThemeContextValue = {
   theme: Theme;

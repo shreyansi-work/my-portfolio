@@ -17,7 +17,7 @@ export default function RotatingTitle({ titles, interval = 2800 }: { titles: str
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
-      <span className="text-muted/60" aria-hidden>
+      <span className="text-muted/70" aria-hidden>
         /
       </span>
       <span className="relative inline-block overflow-hidden py-0.5 align-bottom">

@@ -23,15 +23,15 @@ export default function Education() {
           {education.map((entry, index) => (
             <li key={entry.degree}>
               <Reveal delay={index * 80} className="h-full">
-                <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-panel p-5 transition-colors hover:border-flare/35 sm:p-6">
+                <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-panel p-5 shadow-[var(--shadow-card)] transition-colors hover:border-accent/40 sm:p-6">
                   <div className="flex flex-wrap items-start justify-between gap-3">
                     <span className="inline-flex items-center gap-2 rounded-[0.3rem] border border-flare/25 bg-flare/10 px-2.5 py-1 font-mono text-[0.52rem] uppercase tracking-[0.14em] text-flare">
                       <GraduationIcon width={12} height={12} /> {entry.short}
                     </span>
-                    <span className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">{entry.years}</span>
+                    <span className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">{entry.years}</span>
                   </div>
                   <h3 className="mt-5 text-lg font-semibold leading-snug tracking-tight sm:text-xl">{entry.degree}</h3>
-                  <p className="mt-2 text-[0.78rem] leading-relaxed text-muted">{entry.institute}</p>
+                  <p className="mt-2 text-[0.78rem] leading-relaxed text-secondary">{entry.institute}</p>
                   <span
                     aria-hidden
                     className="pointer-events-none absolute -bottom-5 -right-2 font-display text-[5rem] font-bold leading-none text-fg/[0.035] transition-transform duration-500 group-hover:-translate-y-1"
@@ -53,9 +53,9 @@ export default function Education() {
             />
             <div className="relative flex items-center justify-between">
               <p className="plate">Resume</p>
-              <span className="font-mono text-[0.5rem] uppercase tracking-[0.14em] text-muted">PDF</span>
+              <span className="font-mono text-[0.5rem] uppercase tracking-[0.14em] text-secondary">PDF</span>
             </div>
-            <p className="relative mt-4 text-[0.86rem] leading-relaxed text-muted">
+            <p className="relative mt-4 text-[0.86rem] leading-relaxed text-secondary">
               Two versions are kept current: one tuned for AI full-stack roles, and a general full-stack version. Both are real files served from
               this site.
             </p>
@@ -63,27 +63,27 @@ export default function Education() {
               <a
                 href={profile.resumeAiFullStack}
                 download
-                className="group flex items-center justify-between gap-3 rounded-lg border border-line bg-bg-2/70 px-4 py-3 transition-colors hover:border-flare/40"
+                className="group flex items-center justify-between gap-3 rounded-lg border border-line bg-bg-2/70 px-4 py-3 transition-colors hover:border-accent/40"
               >
                 <span>
-                  <span className="block text-[0.78rem] font-semibold text-fg group-hover:text-flare">AI Full-Stack resume</span>
-                  <span className="mt-0.5 block font-mono text-[0.48rem] uppercase tracking-[0.12em] text-muted">Shreyansi_Resume_AI_FullStack.pdf</span>
+                  <span className="block text-[0.78rem] font-semibold text-fg group-hover:text-accent-hover">AI Full-Stack resume</span>
+                  <span className="mt-0.5 block font-mono text-[0.48rem] uppercase tracking-[0.12em] text-secondary">Shreyansi_Resume_AI_FullStack.pdf</span>
                 </span>
-                <DownloadIcon width={16} height={16} className="shrink-0 text-muted transition-colors group-hover:text-flare" />
+                <DownloadIcon width={16} height={16} className="shrink-0 text-secondary transition-colors group-hover:text-accent-hover" />
               </a>
               <a
                 href={profile.resumeFullStack}
                 download
-                className="group flex items-center justify-between gap-3 rounded-lg border border-line bg-bg-2/70 px-4 py-3 transition-colors hover:border-flare/40"
+                className="group flex items-center justify-between gap-3 rounded-lg border border-line bg-bg-2/70 px-4 py-3 transition-colors hover:border-accent/40"
               >
                 <span>
-                  <span className="block text-[0.78rem] font-semibold text-fg group-hover:text-flare">Full-Stack resume</span>
-                  <span className="mt-0.5 block font-mono text-[0.48rem] uppercase tracking-[0.12em] text-muted">Shreyansi_Resume_FullStack.pdf</span>
+                  <span className="block text-[0.78rem] font-semibold text-fg group-hover:text-accent-hover">Full-Stack resume</span>
+                  <span className="mt-0.5 block font-mono text-[0.48rem] uppercase tracking-[0.12em] text-secondary">Shreyansi_Resume_FullStack.pdf</span>
                 </span>
-                <DownloadIcon width={16} height={16} className="shrink-0 text-muted transition-colors group-hover:text-flare" />
+                <DownloadIcon width={16} height={16} className="shrink-0 text-secondary transition-colors group-hover:text-accent-hover" />
               </a>
             </div>
-            <p className="relative mt-5 inline-flex items-center gap-1.5 border-t border-line pt-4 font-mono text-[0.52rem] uppercase tracking-[0.12em] text-muted">
+            <p className="relative mt-5 inline-flex items-center gap-1.5 border-t border-line pt-4 font-mono text-[0.52rem] uppercase tracking-[0.12em] text-secondary">
               <MapPinIcon width={11} height={11} /> Surat, Gujarat, India
             </p>
           </aside>

@@ -11,7 +11,7 @@ export default function Marquee() {
       <div className="flex w-max animate-marquee items-center">
         {items.map((item, index) => (
           <span key={`${item}-${index}`} className="flex items-center gap-5 px-5" aria-hidden={index >= coreStack.length}>
-            <span className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-muted">{item}</span>
+            <span className="font-mono text-[0.62rem] uppercase tracking-[0.18em] text-secondary">{item}</span>
             <SparkIcon width={9} height={9} className="text-flare/70" />
           </span>
         ))}

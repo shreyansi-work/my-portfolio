@@ -14,7 +14,7 @@ export default function BackToTop() {
       onClick={() => window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })}
       aria-label="Back to top"
       tabIndex={visible ? 0 : -1}
-      className={`fixed bottom-5 right-5 z-40 grid h-12 w-12 place-items-center rounded-lg border border-line-strong bg-bg/85 text-fg shadow-[0_18px_44px_-18px_var(--shadow-plate)] backdrop-blur-xl transition-all duration-300 hover:border-flare hover:text-flare sm:bottom-7 sm:right-7 ${
+      className={`fixed bottom-5 right-5 z-40 grid h-12 w-12 place-items-center rounded-lg border border-line-strong bg-bg/85 text-fg shadow-[0_18px_44px_-18px_var(--shadow-plate)] backdrop-blur-xl transition-all duration-300 hover:border-accent hover:text-accent-hover sm:bottom-7 sm:right-7 ${
         visible ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-3 opacity-0'
       }`}
     >

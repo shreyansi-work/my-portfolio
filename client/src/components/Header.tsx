@@ -52,13 +52,13 @@ export default function Header() {
       >
         <div className="container-x flex h-[4.4rem] items-center justify-between gap-4">
           <Link to="/" className="group flex items-center gap-3" aria-label={`${profile.name}, home`}>
-            <span className="relative grid h-9 w-9 place-items-center overflow-hidden rounded-[0.4rem] border border-line-strong bg-panel text-[0.66rem] font-bold tracking-tight transition-colors group-hover:border-flare">
+            <span className="relative grid h-9 w-9 place-items-center overflow-hidden rounded-[0.4rem] border border-line-strong bg-panel text-[0.66rem] font-bold tracking-tight transition-colors group-hover:border-accent">
               {profile.initials}
               <span className="absolute bottom-1 right-1 h-1 w-1 bg-flare" aria-hidden />
             </span>
             <span className="hidden leading-none sm:block">
               <span className="block font-display text-[0.86rem] font-semibold tracking-tight">{profile.name}</span>
-              <span className="mt-1 block font-mono text-[0.52rem] uppercase tracking-[0.16em] text-muted">{profile.title}</span>
+              <span className="mt-1 block font-mono text-[0.52rem] uppercase tracking-[0.16em] text-secondary">{profile.title}</span>
             </span>
           </Link>
 
@@ -71,10 +71,12 @@ export default function Header() {
                   to={`/#${item.id}`}
                   aria-current={isActive ? 'true' : undefined}
                   className={`relative flex items-center gap-1.5 rounded-[0.35rem] px-3 py-2 font-mono text-[0.62rem] uppercase tracking-[0.1em] transition-colors ${
-                    isActive ? 'bg-panel-2 text-fg' : 'text-muted hover:text-fg'
+                    isActive
+                      ? 'bg-panel-2 text-fg shadow-[inset_0_0_0_1px_var(--line)]'
+                      : 'text-secondary hover:bg-panel/60 hover:text-fg'
                   }`}
                 >
-                  <span className={`text-[0.5rem] ${isActive ? 'text-flare' : 'text-muted/60'}`}>{item.index}</span>
+                  <span className={`text-[0.5rem] ${isActive ? 'text-flare' : 'text-muted/70'}`}>{item.index}</span>
                   {item.label}
                 </Link>
               );
@@ -86,7 +88,7 @@ export default function Header() {
             <a
               href={profile.resumeAiFullStack}
               download
-              className="hidden items-center gap-2 rounded-[0.4rem] border border-line-strong px-3 py-2 font-mono text-[0.6rem] uppercase tracking-[0.1em] text-fg transition-colors hover:border-flare hover:text-flare sm:inline-flex"
+              className="hidden items-center gap-2 rounded-[0.4rem] border border-line-strong px-3 py-2 font-mono text-[0.6rem] uppercase tracking-[0.1em] text-fg transition-colors hover:border-accent hover:text-accent-hover sm:inline-flex"
             >
               <DownloadIcon width={13} height={13} />
               Resume
@@ -105,7 +107,7 @@ export default function Header() {
         </div>
 
         <div className="absolute inset-x-0 bottom-0 h-px bg-transparent" aria-hidden>
-          <div className="h-px origin-left bg-flare" style={{ transform: `scaleX(${progress})` }} />
+          <div className="progress-accent h-px origin-left" style={{ transform: `scaleX(${progress})` }} />
         </div>
       </header>
 
@@ -125,7 +127,7 @@ export default function Header() {
               <span className="grid h-9 w-9 place-items-center rounded-[0.4rem] border border-line-strong bg-panel text-[0.66rem] font-bold">
                 {profile.initials}
               </span>
-              <span className="font-mono text-[0.56rem] uppercase tracking-[0.16em] text-muted">Index</span>
+              <span className="font-mono text-[0.56rem] uppercase tracking-[0.16em] text-secondary">Index</span>
             </span>
             <span className="flex items-center gap-2">
               <ThemeToggle />
@@ -146,11 +148,11 @@ export default function Header() {
                   >
                     <span className="flex items-baseline gap-4">
                       <span className="font-mono text-[0.6rem] text-flare">{item.index}</span>
-                      <span className="font-display text-4xl font-medium tracking-tight transition-colors group-hover:text-flare sm:text-5xl">
+                      <span className="font-display text-4xl font-medium tracking-tight transition-colors group-hover:text-accent-hover sm:text-5xl">
                         {item.label}
                       </span>
                     </span>
-                    <ArrowUpRightIcon width={18} height={18} className="text-muted transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-flare" />
+                    <ArrowUpRightIcon width={18} height={18} className="text-secondary transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-accent-hover" />
                   </Link>
                 </li>
               ))}

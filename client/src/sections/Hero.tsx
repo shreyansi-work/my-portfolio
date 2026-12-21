@@ -60,7 +60,7 @@ export default function Hero() {
       />
       <span
         aria-hidden
-        className="absolute left-7 top-1/2 hidden -translate-y-1/2 font-mono text-[0.52rem] uppercase tracking-[0.34em] text-muted/60 xl:block"
+        className="absolute left-7 top-1/2 hidden -translate-y-1/2 font-mono text-[0.52rem] uppercase tracking-[0.34em] text-muted xl:block"
         style={{ writingMode: 'vertical-rl' }}
       >
         Portfolio — dossier 2026
@@ -75,14 +75,14 @@ export default function Hero() {
             </span>
             <span className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-fg/90">{profile.availability}</span>
           </span>
-          <span className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">
+          <span className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">
             {profile.location} · {profile.facts.timezone}
           </span>
         </div>
 
         <div className="grid items-center gap-14 pt-10 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 lg:pt-14">
           <div className="min-w-0">
-            <p className="flex items-center gap-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-muted">
+            <p className="flex items-center gap-3 font-mono text-[0.6rem] uppercase tracking-[0.22em] text-secondary">
               <span className="h-px w-8 bg-flare" aria-hidden />
               Hello, I&apos;m
             </p>
@@ -99,12 +99,12 @@ export default function Hero() {
               </span>
             </h1>
 
-            <div className="mt-6 flex flex-wrap items-baseline gap-x-2 gap-y-1 font-mono text-[0.66rem] uppercase tracking-[0.12em] text-muted sm:text-[0.72rem]">
+            <div className="mt-6 flex flex-wrap items-baseline gap-x-2 gap-y-1 font-mono text-[0.66rem] uppercase tracking-[0.12em] text-secondary sm:text-[0.72rem]">
               <span>I build as a</span>
               <RotatingTitle titles={profile.rotatingTitles} />
             </div>
 
-            <p className="mt-5 max-w-xl text-[0.94rem] leading-relaxed text-muted sm:text-base">{profile.intro}</p>
+            <p className="mt-5 max-w-xl text-[0.94rem] leading-relaxed text-secondary sm:text-base">{profile.intro}</p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a href="#work" className="btn-primary group">
@@ -151,7 +151,7 @@ export default function Hero() {
                 </a>
               </div>
               <span className="hidden h-4 w-px bg-line sm:block" aria-hidden />
-              <a href={`mailto:${profile.email}`} className="link-underline font-mono text-[0.64rem] text-muted hover:text-fg">
+              <a href={`mailto:${profile.email}`} className="link-underline font-mono text-[0.64rem] text-secondary hover:text-fg">
                 {profile.email}
               </a>
             </div>
@@ -166,7 +166,7 @@ export default function Hero() {
                   <dt className="sr-only">{label}</dt>
                   <dd className="flex items-baseline gap-2">
                     <span className="font-display text-lg font-semibold text-fg">{value}</span>
-                    <span className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">{label}</span>
+                    <span className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">{label}</span>
                   </dd>
                 </div>
               ))}
@@ -185,13 +185,13 @@ export default function Hero() {
         </div>
 
         <div className="mt-16 flex items-center justify-between border-t border-line pt-5 sm:mt-20">
-          <a href="#about" className="group inline-flex items-center gap-3 font-mono text-[0.56rem] uppercase tracking-[0.16em] text-muted hover:text-fg">
-            <span className="grid h-8 w-8 place-items-center rounded-[0.35rem] border border-line transition-colors group-hover:border-flare group-hover:text-flare">
+          <a href="#about" className="group inline-flex items-center gap-3 font-mono text-[0.56rem] uppercase tracking-[0.16em] text-secondary hover:text-fg">
+            <span className="grid h-8 w-8 place-items-center rounded-[0.35rem] border border-line transition-colors group-hover:border-accent group-hover:text-accent-hover">
               <ArrowDownIcon width={14} height={14} className="transition-transform group-hover:translate-y-0.5" />
             </span>
             Scroll to explore
           </a>
-          <span className="hidden font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted sm:block">21.1702° N · 72.8311° E</span>
+          <span className="hidden font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary sm:block">21.1702° N · 72.8311° E</span>
         </div>
       </div>
     </section>

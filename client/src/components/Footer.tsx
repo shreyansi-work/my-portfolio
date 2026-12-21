@@ -29,10 +29,10 @@ export default function Footer() {
               </span>
               <span>
                 <span className="block font-display text-base font-semibold tracking-tight">{profile.name}</span>
-                <span className="mt-0.5 block font-mono text-[0.52rem] uppercase tracking-[0.16em] text-muted">{profile.title}</span>
+                <span className="mt-0.5 block font-mono text-[0.52rem] uppercase tracking-[0.16em] text-secondary">{profile.title}</span>
               </span>
             </Link>
-            <p className="mt-5 max-w-sm text-[0.82rem] leading-relaxed text-muted">
+            <p className="mt-5 max-w-sm text-[0.82rem] leading-relaxed text-secondary">
               Full-stack engineer building production web, mobile, desktop and AI products from Surat, India.
             </p>
             <div className="mt-6 flex items-center gap-2">
@@ -56,7 +56,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               {explore.map((item) => (
                 <li key={item.href}>
-                  <Link to={item.href} className="link-underline text-[0.8rem] text-muted transition-colors hover:text-fg">
+                  <Link to={item.href} className="link-underline text-[0.8rem] text-secondary transition-colors hover:text-fg">
                     {item.label}
                   </Link>
                 </li>
@@ -69,7 +69,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5">
               {work.map((item) => (
                 <li key={item.href}>
-                  <Link to={item.href} className="link-underline text-[0.8rem] text-muted transition-colors hover:text-fg">
+                  <Link to={item.href} className="link-underline text-[0.8rem] text-secondary transition-colors hover:text-fg">
                     {item.label}
                   </Link>
                 </li>
@@ -81,22 +81,22 @@ export default function Footer() {
             <p className="eyebrow">Elsewhere</p>
             <ul className="mt-4 space-y-2.5 text-[0.8rem]">
               <li>
-                <a href={profile.github} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-1 text-muted transition-colors hover:text-fg">
+                <a href={profile.github} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-1 text-secondary transition-colors hover:text-fg">
                   GitHub <ArrowUpRightIcon width={11} height={11} />
                 </a>
               </li>
               <li>
-                <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-1 text-muted transition-colors hover:text-fg">
+                <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-1 text-secondary transition-colors hover:text-fg">
                   LinkedIn <ArrowUpRightIcon width={11} height={11} />
                 </a>
               </li>
               <li>
-                <a href={profile.leetcode} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-1 text-muted transition-colors hover:text-fg">
+                <a href={profile.leetcode} target="_blank" rel="noopener noreferrer" className="link-underline inline-flex items-center gap-1 text-secondary transition-colors hover:text-fg">
                   LeetCode <ArrowUpRightIcon width={11} height={11} />
                 </a>
               </li>
               <li>
-                <a href={`mailto:${profile.email}`} className="link-underline break-all text-muted transition-colors hover:text-fg">
+                <a href={`mailto:${profile.email}`} className="link-underline break-all text-secondary transition-colors hover:text-fg">
                   {profile.email}
                 </a>
               </li>
@@ -107,7 +107,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-line py-6 text-[0.68rem] text-muted sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-line py-6 text-[0.68rem] text-secondary sm:flex-row sm:items-center">
           <p>
             © {new Date().getFullYear()} {profile.name}. All rights reserved.
           </p>

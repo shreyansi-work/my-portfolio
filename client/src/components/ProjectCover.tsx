@@ -52,7 +52,7 @@ function Pill({ children }: { children: ReactNode }) {
 function CoverNarad() {
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>narad / retrieval</span>
         <Pill>grounded</Pill>
       </div>
@@ -103,13 +103,13 @@ function CoverNarad() {
               ))}
             </div>
           </div>
-          <div className="mt-auto flex items-center gap-1 rounded-[0.35rem] border border-line bg-panel px-2 py-1.5 font-mono text-[0.42rem] text-muted">
+          <div className="mt-auto flex items-center gap-1 rounded-[0.35rem] border border-line bg-panel px-2 py-1.5 font-mono text-[0.42rem] text-secondary">
             Ask about a policy…
             <span className="ml-auto grid h-3 w-3 place-items-center rounded-[0.2rem] bg-[var(--accent)] text-[0.42rem] text-ink">↑</span>
           </div>
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Illustration · not a product screenshot</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Illustration · not a product screenshot</p>
     </div>
   );
 }
@@ -127,14 +127,14 @@ function CoverFinlens() {
   ];
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>finlens / evidence</span>
         <Pill>page-level</Pill>
       </div>
       <div className="grid min-h-0 flex-1 grid-cols-[1.15fr_0.85fr] gap-2.5">
         <div className="flex min-h-0 flex-col rounded-lg border border-line bg-bg/80 p-2.5">
           <div className="flex items-center justify-between">
-            <span className="font-mono text-[0.44rem] uppercase tracking-[0.12em] text-muted">Synthetic sample</span>
+            <span className="font-mono text-[0.44rem] uppercase tracking-[0.12em] text-secondary">Synthetic sample</span>
             <span className="font-mono text-[0.44rem] text-[var(--accent)]">Q4 · FY</span>
           </div>
           <svg viewBox="0 0 160 58" className="mt-1 min-h-0 w-full flex-1" aria-hidden preserveAspectRatio="none">
@@ -154,7 +154,7 @@ function CoverFinlens() {
               );
             })}
           </svg>
-          <p className="mt-1 font-mono text-[0.38rem] uppercase tracking-[0.12em] text-muted">Figures are synthetic · not real filings</p>
+          <p className="mt-1 font-mono text-[0.38rem] uppercase tracking-[0.12em] text-secondary">Figures are synthetic · not real filings</p>
         </div>
 
         <div className="flex flex-col gap-1.5">
@@ -171,12 +171,12 @@ function CoverFinlens() {
               <p className="mt-0.5 text-[0.46rem] text-fg/70">{sub}</p>
             </div>
           ))}
-          <div className="mt-auto rounded-[0.4rem] border border-dashed border-line-strong px-2 py-1.5 text-center font-mono text-[0.4rem] uppercase tracking-[0.1em] text-muted">
+          <div className="mt-auto rounded-[0.4rem] border border-dashed border-line-strong px-2 py-1.5 text-center font-mono text-[0.4rem] uppercase tracking-[0.1em] text-secondary">
             abstains if evidence is missing
           </div>
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Architecture illustration · synthetic data</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Architecture illustration · synthetic data</p>
     </div>
   );
 }
@@ -190,7 +190,7 @@ function CoverDeepResearch() {
   ];
   return (
     <div className="flex h-full flex-col justify-between gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>deepresearch / pipeline</span>
         <Pill>MCP</Pill>
       </div>
@@ -205,7 +205,7 @@ function CoverDeepResearch() {
             >
               <span className="font-mono text-[0.42rem] tracking-[0.12em] text-[var(--accent)]">{num}</span>
               <p className="mt-1 font-display text-[0.68rem] font-semibold leading-tight">{title}</p>
-              <p className="mt-0.5 text-[0.44rem] leading-snug text-muted">{sub}</p>
+              <p className="mt-0.5 text-[0.44rem] leading-snug text-secondary">{sub}</p>
             </div>
             {i < stages.length - 1 && (
               <span className="absolute -right-1.5 top-1/2 z-10 -translate-y-1/2 font-mono text-[0.6rem] text-[var(--accent)]" aria-hidden>
@@ -216,7 +216,7 @@ function CoverDeepResearch() {
         ))}
       </div>
 
-      <div className="grid grid-cols-3 gap-1.5 font-mono text-[0.42rem] uppercase tracking-[0.1em] text-muted">
+      <div className="grid grid-cols-3 gap-1.5 font-mono text-[0.42rem] uppercase tracking-[0.1em] text-secondary">
         {[
           ['LangGraph', 'fixed pipeline'],
           ['SSE', 'live progress'],
@@ -224,11 +224,11 @@ function CoverDeepResearch() {
         ].map(([label, sub]) => (
           <div key={label} className="rounded-[0.35rem] border border-line bg-bg/60 px-2 py-1.5">
             <p className="text-fg/80">{label}</p>
-            <p className="mt-0.5 text-[0.38rem] tracking-[0.08em] text-muted">{sub}</p>
+            <p className="mt-0.5 text-[0.38rem] tracking-[0.08em] text-secondary">{sub}</p>
           </div>
         ))}
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Prepared for deployment · not yet live</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Prepared for deployment · not yet live</p>
     </div>
   );
 }
@@ -242,7 +242,7 @@ function CoverMcp() {
   ];
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>claude / mcp bridge</span>
         <Pill>tools</Pill>
       </div>
@@ -251,7 +251,7 @@ function CoverMcp() {
           <div className="rounded-lg border border-[color:var(--accent-line)] bg-[var(--accent-soft)] p-2.5">
             <p className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-[var(--accent)]">MCP client</p>
             <p className="mt-1 font-display text-[0.72rem] font-semibold">Claude</p>
-            <p className="mt-0.5 text-[0.45rem] text-muted">discovers &amp; invokes tools</p>
+            <p className="mt-0.5 text-[0.45rem] text-secondary">discovers &amp; invokes tools</p>
           </div>
           <div className="flex items-center justify-center gap-1 font-mono text-[0.42rem] text-[var(--accent)]">
             <span className="h-px flex-1 bg-[color:var(--accent-line)]" aria-hidden />
@@ -259,7 +259,7 @@ function CoverMcp() {
             <span className="h-px flex-1 bg-[color:var(--accent-line)]" aria-hidden />
           </div>
           <div className="rounded-lg border border-line bg-bg/75 p-2.5">
-            <p className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-muted">MCP server</p>
+            <p className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-secondary">MCP server</p>
             <p className="mt-1 text-[0.46rem] leading-relaxed text-fg/75">Exposes existing production REST endpoints as callable tools.</p>
           </div>
         </div>
@@ -272,12 +272,12 @@ function CoverMcp() {
             </div>
           ))}
           <div className="col-span-2 flex items-center justify-between rounded-lg border border-line-strong bg-bg/85 px-2.5 py-1.5">
-            <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-muted">Production APIs</span>
+            <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-secondary">Production APIs</span>
             <span className="font-mono text-[0.42rem] text-[var(--accent)]">existing backend</span>
           </div>
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Integration illustration · API-backed responses</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Integration illustration · API-backed responses</p>
     </div>
   );
 }
@@ -285,7 +285,7 @@ function CoverMcp() {
 function CoverPaid() {
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>paid / operations</span>
         <Pill>real-time</Pill>
       </div>
@@ -295,24 +295,24 @@ function CoverPaid() {
             <span
               key={item}
               className={`rounded-[0.25rem] px-1.5 py-1 font-mono text-[0.44rem] ${
-                i === 1 ? 'bg-[var(--accent-soft)] text-[var(--accent)]' : 'text-muted'
+                i === 1 ? 'bg-[var(--accent-soft)] text-[var(--accent)]' : 'text-secondary'
               }`}
             >
               {item}
             </span>
           ))}
-          <span className="mt-auto font-mono text-[0.38rem] uppercase tracking-[0.12em] text-muted/70">SaaS console</span>
+          <span className="mt-auto font-mono text-[0.38rem] uppercase tracking-[0.12em] text-secondary/70">SaaS console</span>
         </div>
         <div className="grid min-h-0 grid-cols-2 grid-rows-2 gap-1.5">
           <div className="flex flex-col rounded-lg border border-line bg-bg/70 p-2">
-            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-muted">Revenue</span>
+            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-secondary">Revenue</span>
             <svg viewBox="0 0 100 30" className="mt-1 w-full flex-1" aria-hidden preserveAspectRatio="none">
               <path d="M0 26 L14 22 L28 24 L42 15 L56 18 L70 9 L84 12 L100 4 V30 H0 Z" fill="var(--accent-soft)" />
               <path d="M0 26 L14 22 L28 24 L42 15 L56 18 L70 9 L84 12 L100 4" fill="none" stroke="var(--accent)" strokeWidth="1.3" />
             </svg>
           </div>
           <div className="flex flex-col rounded-lg border border-line bg-bg/70 p-2">
-            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-muted">Subscriptions</span>
+            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-secondary">Subscriptions</span>
             <div className="mt-auto flex items-end gap-1">
               {[35, 58, 44, 70, 52, 84, 64].map((h, i) => (
                 <span
@@ -324,7 +324,7 @@ function CoverPaid() {
             </div>
           </div>
           <div className="flex flex-col justify-between rounded-lg border border-line bg-bg/70 p-2">
-            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-muted">POS terminal</span>
+            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-secondary">POS terminal</span>
             <p className="font-display text-[0.7rem] font-semibold">Payment ready</p>
             <div className="grid grid-cols-4 gap-0.5">
               {Array.from({ length: 8 }).map((_, i) => (
@@ -333,7 +333,7 @@ function CoverPaid() {
             </div>
           </div>
           <div className="flex flex-col rounded-lg border border-line bg-bg/70 p-2">
-            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-muted">Inventory</span>
+            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-secondary">Inventory</span>
             <div className="mt-auto space-y-1.5">
               {[80, 54, 66].map((w) => (
                 <div key={w} className="h-1 overflow-hidden rounded-full bg-line">
@@ -344,7 +344,7 @@ function CoverPaid() {
           </div>
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Illustration · not a product screenshot</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Illustration · not a product screenshot</p>
     </div>
   );
 }
@@ -353,7 +353,7 @@ function CoverRealtime() {
   const bars = [32, 58, 44, 78, 52, 90, 66, 38, 72, 48, 84, 56, 68, 40, 76, 50, 88, 60, 46, 70];
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>real-time / event stream</span>
         <span className="inline-flex items-center gap-1 rounded-full border border-[color:var(--accent-line)] bg-[var(--accent-soft)] px-1.5 py-0.5 font-mono text-[0.42rem] uppercase tracking-[0.12em] text-[var(--accent)]">
           <span className="h-1 w-1 animate-pulse rounded-full bg-[var(--accent)]" /> live
@@ -380,11 +380,11 @@ function CoverRealtime() {
         ].map(([title, sub]) => (
           <div key={title} className="rounded-[0.4rem] border border-line bg-bg/60 px-2 py-1.5">
             <p className="font-mono text-[0.42rem] uppercase tracking-[0.1em] text-[var(--accent)]">{title}</p>
-            <p className="mt-0.5 text-[0.44rem] text-muted">{sub}</p>
+            <p className="mt-0.5 text-[0.44rem] text-secondary">{sub}</p>
           </div>
         ))}
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Illustration · not a product screenshot</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Illustration · not a product screenshot</p>
     </div>
   );
 }
@@ -398,14 +398,14 @@ function CoverMabel() {
           <div className="mt-1.5 flex min-h-0 flex-1 flex-col rounded-[0.75rem] border border-line bg-bg p-2">
             <div className="flex items-center justify-between">
               <span className="font-display text-[0.6rem] font-semibold">Mabel</span>
-              <span className="font-mono text-[0.38rem] text-muted">2 items</span>
+              <span className="font-mono text-[0.38rem] text-secondary">2 items</span>
             </div>
             <div className="mt-1.5 flex gap-1">
               {['All', 'Bowls', 'Drinks'].map((chip, i) => (
                 <span
                   key={chip}
                   className={`rounded-full px-1.5 py-0.5 font-mono text-[0.34rem] ${
-                    i === 0 ? 'bg-[var(--accent)] text-ink' : 'border border-line text-muted'
+                    i === 0 ? 'bg-[var(--accent)] text-ink' : 'border border-line text-secondary'
                   }`}
                 >
                   {chip}
@@ -453,7 +453,7 @@ function CoverMabel() {
             <span className="h-1 w-1 rounded-full bg-[var(--accent)]" /> live chat · push
           </div>
           <div className="mt-1 rounded-lg border border-line bg-bg/70 p-2">
-            <p className="font-mono text-[0.38rem] uppercase tracking-[0.1em] text-muted">Stack</p>
+            <p className="font-mono text-[0.38rem] uppercase tracking-[0.1em] text-secondary">Stack</p>
             <p className="mt-1 text-[0.44rem] leading-relaxed text-fg/70">React Native · NestJS · Stripe · Socket.IO</p>
           </div>
         </div>
@@ -465,7 +465,7 @@ function CoverMabel() {
 function CoverBigdesk() {
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>bigdesk / workspace</span>
         <Pill>desktop</Pill>
       </div>
@@ -476,7 +476,7 @@ function CoverBigdesk() {
               <span className="h-1 w-1 rounded-full bg-[var(--flare)]/70" />
               <span className="h-1 w-1 rounded-full bg-gold/70" />
               <span className="h-1 w-1 rounded-full bg-[var(--accent)]/70" />
-              <span className="ml-1 font-mono text-[0.36rem] uppercase tracking-[0.1em] text-muted">monitor 0{screen + 1}</span>
+              <span className="ml-1 font-mono text-[0.36rem] uppercase tracking-[0.1em] text-secondary">monitor 0{screen + 1}</span>
             </div>
             <div className="flex flex-1 flex-col gap-1.5 p-2">
               <span className="h-1.5 w-[55%] rounded-full bg-line-strong" />
@@ -497,7 +497,7 @@ function CoverBigdesk() {
       </div>
       <div className="rounded-lg border border-line bg-bg/75 p-2.5">
         <div className="flex items-center justify-between">
-          <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-muted">Activity timeline</span>
+          <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-secondary">Activity timeline</span>
           <span className="font-mono text-[0.4rem] text-[var(--accent)]">sync</span>
         </div>
         <div className="mt-2 flex items-end gap-1">
@@ -510,7 +510,7 @@ function CoverBigdesk() {
           ))}
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Illustration · not a product screenshot</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Illustration · not a product screenshot</p>
     </div>
   );
 }
@@ -518,13 +518,13 @@ function CoverBigdesk() {
 function CoverSotira() {
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>sotira / ledger</span>
         <Pill>finance</Pill>
       </div>
       <div className="grid min-h-0 flex-1 grid-cols-[1.2fr_0.8fr] gap-2">
         <div className="flex min-h-0 flex-col rounded-lg border border-line bg-bg/75 p-2.5">
-          <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-muted">Business operations</span>
+          <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-secondary">Business operations</span>
           <div className="mt-1.5 flex-1 space-y-1.5">
             {[
               ['Seller settlement', '92%'],
@@ -533,7 +533,7 @@ function CoverSotira() {
               ['Pending invoices', '38%'],
             ].map(([label, w]) => (
               <div key={label}>
-                <div className="flex justify-between font-mono text-[0.4rem] text-muted">
+                <div className="flex justify-between font-mono text-[0.4rem] text-secondary">
                   <span>{label}</span>
                   <span className="text-fg/45">••••</span>
                 </div>
@@ -546,7 +546,7 @@ function CoverSotira() {
         </div>
         <div className="flex flex-col gap-2">
           <div className="flex flex-1 flex-col rounded-lg border border-line bg-bg/75 p-2.5">
-            <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-muted">Overview</span>
+            <span className="font-mono text-[0.42rem] uppercase tracking-[0.12em] text-secondary">Overview</span>
             <svg viewBox="0 0 100 46" className="mt-1 w-full flex-1" aria-hidden preserveAspectRatio="none">
               <path d="M0 38 L16 32 L32 34 L48 22 L64 26 L80 12 L100 16 V46 H0 Z" fill="var(--accent-soft)" />
               <path d="M0 38 L16 32 L32 34 L48 22 L64 26 L80 12 L100 16" fill="none" stroke="var(--accent)" strokeWidth="1.4" />
@@ -554,11 +554,11 @@ function CoverSotira() {
           </div>
           <div className="rounded-lg border border-line bg-bg/75 px-2.5 py-2">
             <p className="font-mono text-[0.4rem] uppercase tracking-[0.12em] text-[var(--accent)]">One workspace</p>
-            <p className="mt-0.5 text-[0.44rem] text-muted">Sellers · Resellers</p>
+            <p className="mt-0.5 text-[0.44rem] text-secondary">Sellers · Resellers</p>
           </div>
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Illustration · not a product screenshot</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Illustration · not a product screenshot</p>
     </div>
   );
 }
@@ -573,7 +573,7 @@ function CoverGiftCity() {
   ];
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>gift city / utilities</span>
         <Pill>unified billing</Pill>
       </div>
@@ -585,7 +585,7 @@ function CoverGiftCity() {
               i === 0 ? 'border-[color:var(--accent-line)] bg-[var(--accent-soft)]' : 'border-line bg-bg/70'
             }`}
           >
-            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-muted">{name}</span>
+            <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-secondary">{name}</span>
             <div className="mt-2">
               <div className="flex items-end justify-between">
                 <span className="font-display text-[0.7rem] font-semibold leading-none text-fg/85">Consumer</span>
@@ -599,10 +599,10 @@ function CoverGiftCity() {
         ))}
         <div className="flex flex-col justify-center rounded-lg border border-dashed border-line-strong bg-bg/60 p-2.5">
           <span className="font-mono text-[0.4rem] uppercase tracking-[0.1em] text-[var(--accent)]">One consumer view</span>
-          <span className="mt-1 text-[0.44rem] leading-snug text-muted">Billing across every service category.</span>
+          <span className="mt-1 text-[0.44rem] leading-snug text-secondary">Billing across every service category.</span>
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Illustration · not a product screenshot</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Illustration · not a product screenshot</p>
     </div>
   );
 }
@@ -610,7 +610,7 @@ function CoverGiftCity() {
 function CoverStoragedna() {
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>storagedna / records</span>
         <Pill>enterprise</Pill>
       </div>
@@ -628,7 +628,7 @@ function CoverStoragedna() {
               />
             </div>
           ))}
-          <span className="mt-1 font-mono text-[0.38rem] uppercase tracking-[0.12em] text-muted">storage tiers</span>
+          <span className="mt-1 font-mono text-[0.38rem] uppercase tracking-[0.12em] text-secondary">storage tiers</span>
         </div>
         <div className="flex flex-col gap-1.5">
           {['Organizational records', 'Large digital volumes', 'Search & management', 'Responsive interface'].map((row, i) => (
@@ -642,12 +642,12 @@ function CoverStoragedna() {
               <span className="h-1 w-6 rounded-full" style={{ background: i === 0 ? 'var(--accent)' : 'var(--tint-18)' }} />
             </div>
           ))}
-          <div className="mt-auto rounded-[0.4rem] border border-dashed border-line-strong px-2 py-1.5 text-center font-mono text-[0.4rem] uppercase tracking-[0.1em] text-muted">
+          <div className="mt-auto rounded-[0.4rem] border border-dashed border-line-strong px-2 py-1.5 text-center font-mono text-[0.4rem] uppercase tracking-[0.1em] text-secondary">
             secure · maintainable frontend
           </div>
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Illustration · not a product screenshot</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Illustration · not a product screenshot</p>
     </div>
   );
 }
@@ -655,7 +655,7 @@ function CoverStoragedna() {
 function CoverFood() {
   return (
     <div className="flex h-full flex-col gap-2 p-3.5 sm:p-4">
-      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">
+      <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">
         <span>food analyzer / scan</span>
         <Pill>proof of concept</Pill>
       </div>
@@ -689,7 +689,7 @@ function CoverFood() {
           ))}
         </div>
       </div>
-      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-muted/80">Concept illustration · images are generic</p>
+      <p className="font-mono text-[0.4rem] uppercase tracking-[0.14em] text-secondary/80">Concept illustration · images are generic</p>
     </div>
   );
 }

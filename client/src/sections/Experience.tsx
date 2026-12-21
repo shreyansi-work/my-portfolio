@@ -6,7 +6,7 @@ import { ArrowUpRightIcon, BriefcaseIcon, ChevronDownIcon, MapPinIcon } from '..
 
 function Highlight({ text }: { text: string }) {
   return (
-    <li className="flex gap-3 text-[0.82rem] leading-relaxed text-muted">
+    <li className="flex gap-3 text-[0.82rem] leading-relaxed text-secondary">
       <span className="mt-[0.55rem] h-1 w-1 shrink-0 rotate-45 bg-flare" aria-hidden />
       <span>{text}</span>
     </li>
@@ -42,7 +42,7 @@ export default function Experience() {
               </span>
 
               <Reveal delay={index * 90}>
-                <article className="group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 transition-colors hover:border-line-strong sm:p-8">
+                <article className="group relative overflow-hidden rounded-2xl border border-line bg-panel p-6 shadow-[var(--shadow-card)] transition-colors hover:border-accent/40 sm:p-8">
                   <div
                     aria-hidden
                     className="absolute -right-24 -top-24 h-56 w-56 rounded-full opacity-40 blur-3xl transition-opacity duration-500 group-hover:opacity-80"
@@ -50,7 +50,7 @@ export default function Experience() {
                   />
 
                   <div className="relative flex flex-wrap items-center justify-between gap-3">
-                    <span className="inline-flex items-center gap-2 font-mono text-[0.56rem] uppercase tracking-[0.14em] text-muted">
+                    <span className="inline-flex items-center gap-2 font-mono text-[0.56rem] uppercase tracking-[0.14em] text-secondary">
                       <BriefcaseIcon width={13} height={13} className="text-flare" />
                       {job.period}
                     </span>
@@ -59,7 +59,7 @@ export default function Experience() {
                         <span className="h-1 w-1 rounded-full bg-flare" aria-hidden /> current
                       </span>
                     ) : (
-                      <span className="font-mono text-[0.48rem] uppercase tracking-[0.14em] text-muted">completed</span>
+                      <span className="font-mono text-[0.48rem] uppercase tracking-[0.14em] text-secondary">completed</span>
                     )}
                   </div>
 
@@ -70,14 +70,14 @@ export default function Experience() {
                           {job.start}
                         </span>
                         <span className="h-px w-5 bg-line-strong" aria-hidden />
-                        <span className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted">{job.end}</span>
+                        <span className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-secondary">{job.end}</span>
                       </div>
                       <h3 className="mt-4 text-xl font-semibold tracking-tight sm:text-2xl">{job.role}</h3>
                       <p className="mt-1 text-sm font-medium text-flare">{job.company}</p>
-                      <p className="mt-2 inline-flex items-center gap-1.5 font-mono text-[0.52rem] uppercase tracking-[0.12em] text-muted">
+                      <p className="mt-2 inline-flex items-center gap-1.5 font-mono text-[0.52rem] uppercase tracking-[0.12em] text-secondary">
                         <MapPinIcon width={11} height={11} /> {job.location}
                       </p>
-                      <p className="mt-4 text-[0.8rem] leading-relaxed text-muted">{job.summary}</p>
+                      <p className="mt-4 text-[0.8rem] leading-relaxed text-secondary">{job.summary}</p>
 
                       <ul className="mt-5 flex flex-wrap gap-1.5" aria-label="Tech stack">
                         {job.stack.map((tech) => (
@@ -97,9 +97,9 @@ export default function Experience() {
 
                       {job.highlights.length > 3 && (
                         <details className="group/details mt-4 border-t border-line pt-4">
-                          <summary className="flex cursor-pointer items-center justify-between gap-3 rounded-md font-mono text-[0.56rem] uppercase tracking-[0.12em] text-fg/90 hover:text-flare">
+                          <summary className="flex cursor-pointer items-center justify-between gap-3 rounded-md font-mono text-[0.56rem] uppercase tracking-[0.12em] text-fg/90 hover:text-accent-hover">
                             Full responsibilities
-                            <ChevronDownIcon className="chevron h-4 w-4 text-muted transition-transform duration-300" />
+                            <ChevronDownIcon className="chevron h-4 w-4 text-secondary transition-transform duration-300" />
                           </summary>
                           <ul className="mt-3 space-y-3">
                             {job.highlights.slice(3).map((highlight) => (
@@ -110,13 +110,13 @@ export default function Experience() {
                       )}
 
                       <div className="mt-5 border-t border-line pt-4">
-                        <p className="font-mono text-[0.5rem] uppercase tracking-[0.14em] text-muted">Selected projects</p>
+                        <p className="font-mono text-[0.5rem] uppercase tracking-[0.14em] text-secondary">Selected projects</p>
                         <div className="mt-2.5 flex flex-wrap gap-1.5">
                           {job.projects.map((project) => (
                             <Link
                               key={project.slug}
                               to={`/projects/${project.slug}`}
-                              className="group inline-flex items-center gap-1 rounded-[0.3rem] border border-line px-2.5 py-1.5 text-[0.68rem] font-medium text-fg/85 transition-colors hover:border-flare/45 hover:text-flare"
+                              className="group inline-flex items-center gap-1 rounded-[0.3rem] border border-line px-2.5 py-1.5 text-[0.68rem] font-medium text-fg/85 transition-colors hover:border-accent/45 hover:text-accent-hover"
                             >
                               {project.name}
                               <ArrowUpRightIcon width={10} height={10} className="opacity-50 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-100" />

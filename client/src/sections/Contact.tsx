@@ -35,25 +35,25 @@ function ContactLink({
 }) {
   const inner = (
     <>
-      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[0.4rem] border border-line bg-bg-2 text-muted transition-colors group-hover:border-flare/40 group-hover:text-flare">
+      <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[0.4rem] border border-line bg-bg-2 text-secondary transition-colors group-hover:border-accent/40 group-hover:text-accent-hover">
         {icon}
       </span>
       <span className="min-w-0">
-        <span className="block font-mono text-[0.5rem] uppercase tracking-[0.14em] text-muted">{label}</span>
+        <span className="block font-mono text-[0.5rem] uppercase tracking-[0.14em] text-secondary">{label}</span>
         <span className="mt-0.5 block break-words text-[0.78rem] font-medium text-fg">{text}</span>
       </span>
       {href && (
         <ArrowUpRightIcon
           width={14}
           height={14}
-          className="ml-auto shrink-0 text-muted transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-flare"
+          className="ml-auto shrink-0 text-secondary transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-hover"
         />
       )}
     </>
   );
 
   const className =
-    'group flex items-center gap-3.5 rounded-xl border border-line bg-panel px-3.5 py-3 transition-all hover:border-flare/30 hover:bg-panel-2';
+    'group flex items-center gap-3.5 rounded-xl border border-line bg-panel px-3.5 py-3 transition-all hover:border-accent/30 hover:bg-panel-2';
 
   return (
     <li>
@@ -146,16 +146,16 @@ export default function Contact() {
           <div className="mt-6 flex flex-wrap items-start gap-3">
             <a
               href={`mailto:${profile.email}`}
-              className="group inline-flex min-w-0 items-baseline gap-2 font-display text-[clamp(1rem,1.9vw,1.4rem)] font-semibold tracking-tight transition-colors hover:text-flare"
+              className="group inline-flex min-w-0 items-baseline gap-2 font-display text-[clamp(1rem,1.9vw,1.4rem)] font-semibold tracking-tight transition-colors hover:text-accent-hover"
             >
               {profile.email}
-              <ArrowUpRightIcon width={17} height={17} className="shrink-0 text-muted transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-flare" />
+              <ArrowUpRightIcon width={17} height={17} className="shrink-0 text-secondary transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent-hover" />
             </a>
             <button type="button" onClick={copyEmail} className="icon-btn h-9 w-9 shrink-0" aria-label={copied ? 'Email copied' : 'Copy email address'}>
               {copied ? <CheckIcon width={15} height={15} className="text-mint" /> : <CopyIcon width={15} height={15} />}
             </button>
           </div>
-          <p className="mt-2 font-mono text-[0.52rem] uppercase tracking-[0.14em] text-muted" role="status" aria-live="polite">
+          <p className="mt-2 font-mono text-[0.52rem] uppercase tracking-[0.14em] text-secondary" role="status" aria-live="polite">
             {copied ? 'Copied to clipboard' : 'Click to copy · opens your mail app'}
           </p>
 
@@ -186,14 +186,14 @@ export default function Contact() {
 
           <div className="mt-6 rounded-xl border border-line bg-panel p-4">
             <div className="flex items-center justify-between gap-3">
-              <p className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-muted">Resume</p>
+              <p className="font-mono text-[0.52rem] uppercase tracking-[0.14em] text-secondary">Resume</p>
               <DownloadIcon width={13} height={13} className="text-flare/80" />
             </div>
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
               <a
                 href={profile.resumeAiFullStack}
                 download
-                className="group flex items-center gap-2.5 rounded-lg border border-line bg-bg-2/70 px-3 py-2.5 text-[0.7rem] font-semibold transition-colors hover:border-flare/35 hover:text-flare"
+                className="group flex items-center gap-2.5 rounded-lg border border-line bg-bg-2/70 px-3 py-2.5 text-[0.7rem] font-semibold transition-colors hover:border-accent/35 hover:text-accent-hover"
               >
                 <DownloadIcon width={14} height={14} />
                 AI Full-Stack
@@ -201,7 +201,7 @@ export default function Contact() {
               <a
                 href={profile.resumeFullStack}
                 download
-                className="group flex items-center gap-2.5 rounded-lg border border-line bg-bg-2/70 px-3 py-2.5 text-[0.7rem] font-semibold transition-colors hover:border-flare/35 hover:text-flare"
+                className="group flex items-center gap-2.5 rounded-lg border border-line bg-bg-2/70 px-3 py-2.5 text-[0.7rem] font-semibold transition-colors hover:border-accent/35 hover:text-accent-hover"
               >
                 <DownloadIcon width={14} height={14} />
                 Full-Stack
@@ -220,7 +220,7 @@ export default function Contact() {
             <div className="relative flex items-center justify-between gap-4">
               <div>
                 <h3 className="text-xl font-semibold tracking-tight">Send a message</h3>
-                <p className="mt-1 text-[0.78rem] text-muted">Tell me about the role, product or problem.</p>
+                <p className="mt-1 text-[0.78rem] text-secondary">Tell me about the role, product or problem.</p>
               </div>
               <span className="grid h-9 w-9 shrink-0 place-items-center rounded-[0.4rem] border border-line bg-bg-2 text-flare">
                 <MailIcon width={16} height={16} />
@@ -229,7 +229,7 @@ export default function Contact() {
 
             <div className="relative mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div>
-                <label htmlFor="name" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">
+                <label htmlFor="name" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">
                   Name
                 </label>
                 <input
@@ -246,13 +246,13 @@ export default function Contact() {
                   aria-describedby={err('name') ? 'name-error' : undefined}
                 />
                 {err('name') && (
-                  <p id="name-error" className="mt-1.5 text-[0.68rem] text-red-400">
+                  <p id="name-error" className="mt-1.5 text-[0.68rem] text-danger">
                     {err('name')}
                   </p>
                 )}
               </div>
               <div>
-                <label htmlFor="email" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">
+                <label htmlFor="email" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">
                   Email
                 </label>
                 <input
@@ -269,7 +269,7 @@ export default function Contact() {
                   aria-describedby={err('email') ? 'email-error' : undefined}
                 />
                 {err('email') && (
-                  <p id="email-error" className="mt-1.5 text-[0.68rem] text-red-400">
+                  <p id="email-error" className="mt-1.5 text-[0.68rem] text-danger">
                     {err('email')}
                   </p>
                 )}
@@ -277,7 +277,7 @@ export default function Contact() {
             </div>
 
             <div className="relative mt-4">
-              <label htmlFor="subject" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">
+              <label htmlFor="subject" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">
                 Subject
               </label>
               <input
@@ -293,14 +293,14 @@ export default function Contact() {
                 aria-describedby={err('subject') ? 'subject-error' : undefined}
               />
               {err('subject') && (
-                <p id="subject-error" className="mt-1.5 text-[0.68rem] text-red-400">
+                <p id="subject-error" className="mt-1.5 text-[0.68rem] text-danger">
                   {err('subject')}
                 </p>
               )}
             </div>
 
             <div className="relative mt-4">
-              <label htmlFor="message" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-muted">
+              <label htmlFor="message" className="font-mono text-[0.54rem] uppercase tracking-[0.14em] text-secondary">
                 Message
               </label>
               <textarea
@@ -316,10 +316,10 @@ export default function Contact() {
                 aria-describedby={err('message') ? 'message-error' : 'message-count'}
               />
               <div className="mt-1.5 flex justify-between gap-4 text-[0.66rem]">
-                <span id="message-error" className="text-red-400">
+                <span id="message-error" className="text-danger">
                   {err('message')}
                 </span>
-                <span id="message-count" className="ml-auto font-mono text-[0.6rem] text-muted">
+                <span id="message-count" className="ml-auto font-mono text-[0.6rem] text-secondary">
                   {values.message.length}/{LIMITS.message.max}
                 </span>
               </div>
@@ -350,11 +350,11 @@ export default function Contact() {
                     <CheckIcon width={17} height={17} /> {feedback}
                   </p>
                 )}
-                {status === 'error' && <p className="font-medium text-red-400">{feedback}</p>}
+                {status === 'error' && <p className="font-medium text-danger">{feedback}</p>}
               </div>
             </div>
 
-            <p className="relative mt-4 font-mono text-[0.5rem] uppercase tracking-[0.12em] text-muted">
+            <p className="relative mt-4 font-mono text-[0.5rem] uppercase tracking-[0.12em] text-secondary">
               Your details are only used to reply to this message.
             </p>
           </form>

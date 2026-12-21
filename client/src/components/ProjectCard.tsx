@@ -25,7 +25,7 @@ export default function ProjectCard({ project, number, size = 'standard' }: Prop
   return (
     <article
       style={vars}
-      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-panel transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_28px_90px_-48px_var(--accent)]"
+      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-panel shadow-[var(--shadow-card)] transition-all duration-500 hover:-translate-y-1 hover:border-[color:var(--accent-line)] hover:shadow-[0_28px_90px_-48px_var(--accent)]"
     >
       <Link
         to={`/projects/${project.slug}`}
@@ -45,7 +45,7 @@ export default function ProjectCard({ project, number, size = 'standard' }: Prop
           <span className="h-2.5 w-px bg-line-strong" aria-hidden />
           <span className="text-fg/75">{groupLabel}</span>
           <span className="h-2.5 w-px bg-line-strong" aria-hidden />
-          <span className="text-muted">{project.company ?? project.kind.replace('-', ' ')}</span>
+          <span className="text-secondary">{project.company ?? project.kind.replace('-', ' ')}</span>
         </div>
 
         <div className="mt-3 flex items-start justify-between gap-4">
@@ -57,14 +57,14 @@ export default function ProjectCard({ project, number, size = 'standard' }: Prop
             >
               {project.name}
             </h3>
-            <p className="mt-1 text-[0.8rem] font-medium leading-snug text-muted">{project.subtitle}</p>
+            <p className="mt-1 text-[0.8rem] font-medium leading-snug text-secondary">{project.subtitle}</p>
           </div>
-          <span className="mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-[0.4rem] border border-line text-muted transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:border-[color:var(--accent-line)] group-hover:text-[var(--accent)]">
+          <span className="mt-1 grid h-9 w-9 shrink-0 place-items-center rounded-[0.4rem] border border-line text-secondary transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:border-[color:var(--accent-line)] group-hover:text-[var(--accent)]">
             <ArrowUpRightIcon width={15} height={15} />
           </span>
         </div>
 
-        <p className="mt-3 line-clamp-2 text-[0.82rem] leading-relaxed text-muted">{project.summary}</p>
+        <p className="mt-3 line-clamp-2 text-[0.82rem] leading-relaxed text-secondary">{project.summary}</p>
 
         <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Technologies used">
           {project.tech.slice(0, 4).map((tech) => (
@@ -94,7 +94,7 @@ export default function ProjectCard({ project, number, size = 'standard' }: Prop
         )}
 
         <div className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-4">
-          <span className="mt-0 font-mono text-[0.52rem] uppercase tracking-[0.14em] text-muted">Case study</span>
+          <span className="mt-0 font-mono text-[0.52rem] uppercase tracking-[0.14em] text-secondary">Case study</span>
           <span className="inline-flex items-center gap-1 text-[0.72rem] font-semibold text-fg transition-colors group-hover:text-[var(--accent)]">
             Read case study <ArrowUpRightIcon width={12} height={12} />
           </span>

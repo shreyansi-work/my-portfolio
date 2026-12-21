@@ -68,7 +68,7 @@ export default function HeroSchematic() {
             <span className="h-1.5 w-1.5 rounded-full bg-flare/80" aria-hidden />
             <span className="h-1.5 w-1.5 rounded-full bg-gold/80" aria-hidden />
             <span className="h-1.5 w-1.5 rounded-full bg-mint/80" aria-hidden />
-            <span className="ml-2 font-mono text-[0.54rem] uppercase tracking-[0.16em] text-muted">shreyansi.system</span>
+            <span className="ml-2 font-mono text-[0.54rem] uppercase tracking-[0.16em] text-secondary">shreyansi.system</span>
           </div>
           <span className="inline-flex items-center gap-1.5 font-mono text-[0.5rem] uppercase tracking-[0.14em] text-flare">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-flare" aria-hidden /> live
@@ -81,7 +81,7 @@ export default function HeroSchematic() {
           <span className="pointer-events-none absolute right-3 top-3 h-3 w-3 border-r border-t border-line-strong" aria-hidden />
           <span className="pointer-events-none absolute bottom-3 left-3 h-3 w-3 border-b border-l border-line-strong" aria-hidden />
           <span className="pointer-events-none absolute bottom-3 right-3 h-3 w-3 border-b border-r border-line-strong" aria-hidden />
-          <span className="pointer-events-none absolute left-1/2 top-3 -translate-x-1/2 font-mono text-[0.46rem] uppercase tracking-[0.2em] text-muted/70">
+          <span className="pointer-events-none absolute left-1/2 top-3 -translate-x-1/2 font-mono text-[0.46rem] uppercase tracking-[0.2em] text-secondary/70">
             fig. 001 — system map
           </span>
 
@@ -159,11 +159,11 @@ export default function HeroSchematic() {
                 }`}
                 style={{ left: layer.left, top: layer.top }}
               >
-                <span className={`font-mono text-[0.46rem] tracking-[0.16em] ${selected ? 'text-flare' : 'text-muted'}`}>{layer.n}</span>
+                <span className={`font-mono text-[0.46rem] tracking-[0.16em] ${selected ? 'text-flare' : 'text-secondary'}`}>{layer.n}</span>
                 <span className="mt-1 block font-display text-[0.78rem] font-semibold leading-none tracking-tight sm:text-[0.86rem]">
                   {layer.label}
                 </span>
-                <span className="mt-1.5 block font-mono text-[0.44rem] leading-snug text-muted sm:text-[0.5rem]">{layer.short}</span>
+                <span className="mt-1.5 block font-mono text-[0.44rem] leading-snug text-secondary sm:text-[0.5rem]">{layer.short}</span>
               </button>
             );
           })}
@@ -179,10 +179,10 @@ export default function HeroSchematic() {
             <span className="text-flare">
               {current.n} / {current.label}
             </span>
-            <span className="text-muted">hover or tap a node</span>
+            <span className="text-secondary">hover or tap a node</span>
           </div>
           <p className="mt-2 min-h-[2.6rem] text-[0.74rem] leading-relaxed text-fg/75">{current.detail}</p>
-          <div className="mt-3 flex items-center gap-2 border-t border-line pt-3 font-mono text-[0.55rem] text-muted">
+          <div className="mt-3 flex items-center gap-2 border-t border-line pt-3 font-mono text-[0.55rem] text-secondary">
             <span className="text-flare">$</span>
             <span>status</span>
             <span className="text-fg/80">building useful systems</span>

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <style>
-    .bg { fill: #06080f; }
-    .ring { stroke: #f3eee2; stroke-opacity: 0.28; }
-    .fg { fill: #f3eee2; }
-    .mark { fill: #ff5a2b; }
+    .bg { fill: #080B16; }
+    .ring { stroke: #F1F3FA; stroke-opacity: 0.28; }
+    .fg { fill: #F1F3FA; }
+    .mark { fill: #A78BFA; }
     @media (prefers-color-scheme: light) {
-      .bg { fill: #f1ece0; }
-      .ring { stroke: #101728; stroke-opacity: 0.3; }
-      .fg { fill: #101728; }
-      .mark { fill: #b3380f; }
+      .bg { fill: #F5F4FA; }
+      .ring { stroke: #25213A; stroke-opacity: 0.3; }
+      .fg { fill: #25213A; }
+      .mark { fill: #7C3AED; }
     }
   </style>
   <rect class="bg" width="64" height="64" rx="14"/>

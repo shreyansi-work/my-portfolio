@@ -11,7 +11,7 @@
     var theme = stored === 'light' || stored === 'dark' ? stored : prefersLight ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'light' ? '#f1ece0' : '#06080f');
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#F5F4FA' : '#080B16');
   } catch (error) {
     /* leave the default dark theme in place */
   }

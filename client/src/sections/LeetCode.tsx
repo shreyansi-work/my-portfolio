@@ -41,9 +41,9 @@ export default function LeetCode() {
                 {solved}
                 <span className="text-flare">+</span>
               </p>
-              <p className="mt-2 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-muted">problems solved</p>
+              <p className="mt-2 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-secondary">problems solved</p>
 
-              <p className="mt-5 max-w-md text-[0.86rem] leading-relaxed text-muted">
+              <p className="mt-5 max-w-md text-[0.86rem] leading-relaxed text-secondary">
                 Regular practice with data structures and algorithms, alongside the day-to-day engineering work. No contest ratings, badges or
                 rankings are claimed here — the public profile is linked directly.
               </p>
@@ -58,13 +58,13 @@ export default function LeetCode() {
                   View LeetCode profile
                   <ArrowUpRightIcon width={14} height={14} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </a>
-                <span className="font-mono text-[0.54rem] uppercase tracking-[0.12em] text-muted">opens in a new tab</span>
+                <span className="font-mono text-[0.54rem] uppercase tracking-[0.12em] text-secondary">opens in a new tab</span>
               </div>
             </div>
 
             <div className="relative">
               <div className="rounded-xl border border-line bg-bg/75 p-4 sm:p-5">
-                <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.14em] text-muted">
+                <div className="flex items-center justify-between font-mono text-[0.5rem] uppercase tracking-[0.14em] text-secondary">
                   <span className="inline-flex items-center gap-1.5">
                     <CodeIcon width={12} height={12} /> Practice grid
                   </span>
@@ -87,7 +87,7 @@ export default function LeetCode() {
                     );
                   })}
                 </div>
-                <div className="mt-4 flex items-center justify-between border-t border-line pt-3 font-mono text-[0.48rem] uppercase tracking-[0.12em] text-muted">
+                <div className="mt-4 flex items-center justify-between border-t border-line pt-3 font-mono text-[0.48rem] uppercase tracking-[0.12em] text-secondary">
                   <span>Abstract illustration</span>
                   <span>not a stats export</span>
                 </div>

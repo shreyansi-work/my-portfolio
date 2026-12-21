@@ -108,13 +108,13 @@ export default function ProjectPage({ project }: { project: Project }) {
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-[0.56rem] uppercase tracking-[0.16em]">
             <Link
               to="/#work"
-              className="group inline-flex items-center gap-1.5 text-muted transition-colors hover:text-[var(--accent)]"
+              className="group inline-flex items-center gap-1.5 text-secondary transition-colors hover:text-[var(--accent)]"
             >
               <ChevronLeftIcon width={12} height={12} className="transition-transform group-hover:-translate-x-0.5" />
               All projects
             </Link>
             <span className="h-3 w-px bg-line-strong" aria-hidden />
-            <span className="text-muted/70">Case study {String(number).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}</span>
+            <span className="text-secondary/70">Case study {String(number).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}</span>
             <span className="ml-auto hidden rounded-[0.3rem] border border-[color:var(--accent-line)] bg-[var(--accent-soft)] px-2 py-1 text-[var(--accent)] sm:inline-block">
               {groupLabel[project.group]}
             </span>
@@ -132,13 +132,13 @@ export default function ProjectPage({ project }: { project: Project }) {
               <p className="animate-rise mt-4 max-w-2xl text-lg font-medium leading-snug text-fg/85 sm:text-xl" style={{ animationDelay: '80ms' }}>
                 {project.subtitle}
               </p>
-              <p className="serif-italic mt-5 max-w-xl text-[1.3rem] leading-snug text-muted sm:text-[1.55rem]">
+              <p className="serif-italic mt-5 max-w-xl text-[1.3rem] leading-snug text-secondary sm:text-[1.55rem]">
                 {project.tagline}
               </p>
             </div>
 
             <Reveal variant="right" delay={60}>
-              <div className="rounded-2xl border border-line bg-panel p-5 sm:p-6">
+              <div className="rounded-2xl border border-line bg-panel p-5 shadow-[var(--shadow-card)] sm:p-6">
                 <div className="flex items-center justify-between">
                   <p className="plate">Dossier</p>
                   <span className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-[var(--accent)]">
@@ -148,7 +148,7 @@ export default function ProjectPage({ project }: { project: Project }) {
                 <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-4">
                   {meta.map(([label, value]) => (
                     <div key={label} className="border-t border-line pt-3">
-                      <dt className="font-mono text-[0.5rem] uppercase tracking-[0.14em] text-muted">{label}</dt>
+                      <dt className="font-mono text-[0.5rem] uppercase tracking-[0.14em] text-secondary">{label}</dt>
                       <dd className="mt-1.5 text-[0.8rem] font-medium leading-snug text-fg">{value}</dd>
                     </div>
                   ))}
@@ -176,7 +176,7 @@ export default function ProjectPage({ project }: { project: Project }) {
                     ))}
                   </div>
                 ) : (
-                  <p className="mt-5 border-t border-line pt-4 font-mono text-[0.52rem] leading-relaxed tracking-[0.06em] text-muted">
+                  <p className="mt-5 border-t border-line pt-4 font-mono text-[0.52rem] leading-relaxed tracking-[0.06em] text-secondary">
                     {project.group === 'professional'
                       ? 'Private product — no public demo or repository is available.'
                       : 'No public link is available for this project.'}
@@ -198,13 +198,13 @@ export default function ProjectPage({ project }: { project: Project }) {
               </div>
             </div>
 
-            <figcaption className="flex flex-col justify-between rounded-2xl border border-line bg-panel p-5 sm:p-6">
+            <figcaption className="flex flex-col justify-between rounded-2xl border border-line bg-panel p-5 shadow-[var(--shadow-card)] sm:p-6">
               <div>
                 <p className="plate">Figure {String(number).padStart(2, '0')}</p>
                 <h2 className="mt-4 font-display text-[1.45rem] font-semibold leading-[1.05] tracking-[-0.035em] sm:text-[1.6rem]">
                   An original schematic, <span className="serif-italic text-[var(--accent)]">not a screenshot</span>.
                 </h2>
-                <p className="mt-3 text-[0.82rem] leading-relaxed text-muted">
+                <p className="mt-3 text-[0.82rem] leading-relaxed text-secondary">
                   {project.group === 'professional'
                     ? 'The product interface and its data are private. This plate illustrates the system conceptually, using only what the case study describes.'
                     : 'This plate illustrates how the project fits together, using only the details described in the case study.'}
@@ -213,11 +213,11 @@ export default function ProjectPage({ project }: { project: Project }) {
 
               <dl className="mt-6 grid grid-cols-2 gap-x-5 gap-y-3 border-t border-line pt-4">
                 <div>
-                  <dt className="font-mono text-[0.48rem] uppercase tracking-[0.14em] text-muted">Subject</dt>
+                  <dt className="font-mono text-[0.48rem] uppercase tracking-[0.14em] text-secondary">Subject</dt>
                   <dd className="mt-1 text-[0.78rem] font-medium leading-snug text-fg/90">{project.category}</dd>
                 </div>
                 <div>
-                  <dt className="font-mono text-[0.48rem] uppercase tracking-[0.14em] text-muted">Plate</dt>
+                  <dt className="font-mono text-[0.48rem] uppercase tracking-[0.14em] text-secondary">Plate</dt>
                   <dd className="mt-1 text-[0.78rem] font-medium leading-snug text-fg/90">
                     {String(number).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}
                   </dd>
@@ -231,7 +231,7 @@ export default function ProjectPage({ project }: { project: Project }) {
       {/* Case study body ------------------------------------------------- */}
       <div className="container-x mt-12">
         <StudyBlock index="01" label="Overview" title={<>The short version.</>}>
-          <div className="max-w-2xl space-y-4 text-[0.95rem] leading-relaxed text-muted sm:text-base">
+          <div className="max-w-2xl space-y-4 text-[0.95rem] leading-relaxed text-secondary sm:text-base">
             {project.overview.map((paragraph, index) => (
               <p key={paragraph} className={index === 0 ? 'text-lg leading-relaxed text-fg/90 sm:text-xl' : undefined}>
                 {paragraph}
@@ -246,8 +246,8 @@ export default function ProjectPage({ project }: { project: Project }) {
               ['Visibility', project.links?.length ? 'Public links available' : 'Private / internal'],
               ['Category', project.category],
             ].map(([label, value]) => (
-              <li key={label} className="bg-bg p-4">
-                <p className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">{label}</p>
+              <li key={label} className="bg-panel p-4">
+                <p className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">{label}</p>
                 <p className="mt-2 text-[0.8rem] font-medium leading-snug text-fg">{value}</p>
               </li>
             ))}
@@ -257,7 +257,7 @@ export default function ProjectPage({ project }: { project: Project }) {
         <StudyBlock index="02" label="Problem & purpose" title={<>Why it needed to exist.</>}>
           <div className="relative rounded-2xl border border-line bg-bg-2/60 p-6 sm:p-8">
             <span className="absolute left-0 top-7 h-10 w-[3px] bg-[var(--accent)]" aria-hidden />
-            <div className="space-y-4 text-[0.95rem] leading-relaxed text-muted sm:text-base">
+            <div className="space-y-4 text-[0.95rem] leading-relaxed text-secondary sm:text-base">
               {project.problem.map((paragraph, index) => (
                 <p key={paragraph} className={index === 0 ? 'text-fg/90' : undefined}>
                   {paragraph}
@@ -298,7 +298,7 @@ export default function ProjectPage({ project }: { project: Project }) {
 
         {project.approach && (
           <StudyBlock index="05" label="Technical approach" title={<>How it is put together.</>}>
-            <div className="max-w-2xl space-y-4 text-[0.95rem] leading-relaxed text-muted sm:text-base">
+            <div className="max-w-2xl space-y-4 text-[0.95rem] leading-relaxed text-secondary sm:text-base">
               {project.approach.map((paragraph, index) => (
                 <p key={paragraph} className={index === 0 ? 'text-fg/90' : undefined}>
                   {paragraph}
@@ -310,10 +310,10 @@ export default function ProjectPage({ project }: { project: Project }) {
 
         {project.architecture && (
           <StudyBlock index="06" label="Architecture" title={<>The system, drawn simply.</>}>
-            <p className="mb-6 max-w-2xl text-[0.92rem] leading-relaxed text-muted">{project.architecture.intro}</p>
+            <p className="mb-6 max-w-2xl text-[0.92rem] leading-relaxed text-secondary">{project.architecture.intro}</p>
             <ProjectDiagram stages={project.architecture.stages} accent={project.accent} />
             {project.architecture.caveat && (
-              <p className="mt-4 flex items-start gap-2 font-mono text-[0.54rem] leading-relaxed tracking-[0.04em] text-muted">
+              <p className="mt-4 flex items-start gap-2 font-mono text-[0.54rem] leading-relaxed tracking-[0.04em] text-secondary">
                 <span className="mt-[0.42rem] h-1 w-1 shrink-0 rotate-45 bg-[var(--accent)]" aria-hidden />
                 {project.architecture.caveat}
               </p>
@@ -342,7 +342,7 @@ export default function ProjectPage({ project }: { project: Project }) {
           <StudyBlock index="08" label="Honest notes" title={<>What this page does not claim.</>}>
             <ul className="space-y-3 rounded-2xl border border-dashed border-line-strong bg-bg-2/50 p-6 sm:p-7">
               {project.notes.map((note) => (
-                <li key={note} className="flex items-start gap-3 text-[0.86rem] leading-relaxed text-muted">
+                <li key={note} className="flex items-start gap-3 text-[0.86rem] leading-relaxed text-secondary">
                   <span className="mt-[0.5rem] h-1 w-1 shrink-0 rotate-45 bg-[var(--accent)]" aria-hidden />
                   <span>{note}</span>
                 </li>
@@ -370,7 +370,7 @@ export default function ProjectPage({ project }: { project: Project }) {
                 </div>
                 <Link
                   to="/#work"
-                  className="group inline-flex items-center gap-2 font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted transition-colors hover:text-[var(--accent)]"
+                  className="group inline-flex items-center gap-2 font-mono text-[0.58rem] uppercase tracking-[0.14em] text-secondary transition-colors hover:text-[var(--accent)]"
                 >
                   <ChevronLeftIcon width={12} height={12} className="transition-transform group-hover:-translate-x-0.5" />
                   Back to all projects
@@ -394,22 +394,22 @@ export default function ProjectPage({ project }: { project: Project }) {
         <div className="grid gap-3 sm:grid-cols-2">
           <Link
             to={`/projects/${previous.slug}`}
-            className="group rounded-2xl border border-line bg-panel p-5 transition-colors hover:border-[color:var(--accent-line)]"
+            className="group rounded-2xl border border-line bg-panel p-5 shadow-[var(--shadow-card)] transition-colors hover:border-[color:var(--accent-line)]"
           >
-            <span className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">Previous case study</span>
+            <span className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">Previous case study</span>
             <span className="mt-2 flex items-center gap-2 font-display text-lg font-semibold tracking-tight transition-colors group-hover:text-[var(--accent)]">
-              <ChevronLeftIcon width={15} height={15} className="text-muted transition-transform group-hover:-translate-x-0.5" />
+              <ChevronLeftIcon width={15} height={15} className="text-secondary transition-transform group-hover:-translate-x-0.5" />
               {previous.name}
             </span>
           </Link>
           <Link
             to={`/projects/${next.slug}`}
-            className="group rounded-2xl border border-line bg-panel p-5 text-right transition-colors hover:border-[color:var(--accent-line)]"
+            className="group rounded-2xl border border-line bg-panel p-5 text-right shadow-[var(--shadow-card)] transition-colors hover:border-[color:var(--accent-line)]"
           >
-            <span className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-muted">Next case study</span>
+            <span className="font-mono text-[0.5rem] uppercase tracking-[0.16em] text-secondary">Next case study</span>
             <span className="mt-2 flex items-center justify-end gap-2 font-display text-lg font-semibold tracking-tight transition-colors group-hover:text-[var(--accent)]">
               {next.name}
-              <ArrowRightIcon width={15} height={15} className="text-muted transition-transform group-hover:translate-x-0.5" />
+              <ArrowRightIcon width={15} height={15} className="text-secondary transition-transform group-hover:translate-x-0.5" />
             </span>
           </Link>
         </div>
@@ -417,7 +417,7 @@ export default function ProjectPage({ project }: { project: Project }) {
         <div className="mt-4 flex flex-col items-start justify-between gap-4 rounded-2xl border border-line-strong bg-bg-2/70 p-6 sm:flex-row sm:items-center sm:p-7">
           <div>
             <p className="font-mono text-[0.52rem] uppercase tracking-[0.16em] text-[var(--accent)]">End of case study</p>
-            <p className="mt-2 max-w-xl text-[0.9rem] leading-relaxed text-muted">
+            <p className="mt-2 max-w-xl text-[0.9rem] leading-relaxed text-secondary">
               Want the full picture? Browse every project, or get in touch about this kind of work.
             </p>
           </div>
